@@ -13,6 +13,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 > is the canonical record.
 
 ## [Unreleased]
+
+### Changed
+
+- License changed from AGPL-3.0-only to MIT (operator license-strategy change, 2026-12-09; see `docs/design/license-strategy-mit-2026-12-09.md` in dracon-utilities). Previously released versions remain under their original AGPL-3.0-only terms.
+
 ## [0.112.53] - 2026-11-14
 
 ### Fixed
