@@ -737,7 +737,7 @@ The release binary is approximately 3MB, making it suitable for:
 
 ## License
 
-AGPL-3.0-only — see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE).
 
 ---
 

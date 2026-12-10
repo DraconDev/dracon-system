@@ -4,7 +4,7 @@ version = "0.112.53"
 edition = "2021"
 # See dracon-sync/Cargo.toml — workspace-wide MSRV, audit F84.
 rust-version = "1.89"
-license = "AGPL-3.0-only"
+license = "MIT"
 description = "Disk, process, storage, and service diagnostics for local development machines"
 readme = "README.md"
 repository = "https://github.com/DraconDev/dracon-system-disk-process-guard-doctor"
